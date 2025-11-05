@@ -13,7 +13,7 @@
   {% else %}
     <div class="text-center mt-5">
       <h3>Login to your Student Portal</h3>
-      <a href="{% url 'account_login' %}" class="btn btn-outline-danger mt-3">
+      <a href="{% provider_login_url 'google' %}" class="btn btn-outline-danger mt-3">
         <img src="https://developers.google.com/identity/images/g-logo.png" width="20" alt="Google logo">
         Login with Google
       </a>
